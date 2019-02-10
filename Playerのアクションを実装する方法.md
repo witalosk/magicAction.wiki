@@ -2,7 +2,7 @@
 1. 対象のオブジェクト(無い場合は空のオブジェクト)にScripts > ActionTriggerをアタッチ
 2. そのオブジェクトにBoxCollider2Dをアタッチ
 3. そのオブジェクトのLayerをActionTriggerに変更
-4. ActionTriggerのActionsのSizeを1にし、+を押した後、処理したい関数を指定
+4. ActionTriggerのActionsのSizeを1にし、+を押した後、実行したい関数を指定
 5. ゲーム中にPlayerを対象オブジェクトのBoxCollider2Dの前まで移動させ、スペースキーを押すと指定した関数が実行される  
 (Playerの正面にあるActionTriggerレイヤーのColliderを取得し、そのオブジェクトのActionTriggerに指定された関数を実行)
   
