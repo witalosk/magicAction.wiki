@@ -6,7 +6,7 @@
 5. ゲーム中にPlayerを対象オブジェクトのBoxCollider2Dの前まで移動させ、スペースキーを押すと指定した関数が実行される
 (Playerの正面にあるActionTriggerレイヤーのColliderを取得し、そのオブジェクトのActionTriggerに指定された関数を実行)
 
-※ActionTriggerの使用例としてBlowerを作成した
+**※ActionTriggerの使用例としてBlowerを作成した**
 
 他にも例えば、、、
 1. 箱を作ってActionTrigger、BoxColliderをアタッチし、LayerをActionTriggerに変更
