@@ -1,2 +1,1 @@
-Welcome to the magicAction wiki!
-
+[[Playerのアクションを実装する方法]]
